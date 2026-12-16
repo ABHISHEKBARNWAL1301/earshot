@@ -64,3 +64,7 @@ Transcribe an existing audio file:
 ```bash
 /Applications/Earshot.app/Contents/MacOS/Earshot transcribe call.m4a en-IN
 ```
+
+## License
+
+[MIT](LICENSE)
